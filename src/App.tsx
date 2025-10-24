@@ -1,4 +1,4 @@
-import React, {useState} from "react";
+import {useState} from "react";
 import SearchComponent from './components/searchComponent';
 import ShowCourseComponent  from './components/showComponent';
 import UserCartComponent  from './components/cartComponent';

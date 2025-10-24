@@ -28,7 +28,7 @@ const ShowCourseComponent:React.FC<ShowCourseProps> = (
 					<div className="product" key={product.id}>
 						<img src={product.image} alt={product.name} />
 						<h2>{product.name}</h2>
-						<p>Price: ₹{product.price}</p>
+						<p>Price: ${product.price}</p>
 						<button
 							className="add-to-cart-button"
 							onClick={() => addCourseToCartFunction(product)}

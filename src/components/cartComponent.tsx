@@ -90,7 +90,7 @@ return (
 	<div className="checkout-section">
 		<div className="checkout-total">
 			<p className="total">Total Amount: 
-				₹{totalAmountCalculationFunction()}
+				${totalAmountCalculationFunction()}
 			</p>
 		</div>
 		<button
